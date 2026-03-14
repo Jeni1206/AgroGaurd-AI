@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroGuard AI | Intelligent Crop Health Assistant</title>
+    <meta name="description"
+        content="An offline-first Android application to help farmers detect crop diseases, verify leaf authenticity, and get market insights using Edge AI.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">AgroGuard AI 🌱</div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#impact">Impact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Protect Your Crops with Edge AI</h1>
+                <p>An intelligent, offline Android assistant combining mobile technology and artificial intelligence to
+                    detect plant diseases, verify leaf authenticity, and suggest market insights—all directly from the
+                    field.</p>
+
+                <div class="cta-group">
+                    <a href="#download" class="btn btn-primary">Download APK</a>
+                    <a href="#how-it-works" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <!-- A CSS-styled mockup of an Android phone -->
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="mockup-header">AgroGuard AI Dashboard</div>
+                        <div class="mockup-img"></div>
+                        <div class="mockup-results">
+                            <strong>Crop:</strong> Tomato<br>
+                            <span class="danger"><strong>Disease:</strong> Early Blight</span><br>
+                            <strong>Confidence:</strong> 91%<br>
+                            <span class="success">Authenticity: Real Leaf</span><br><br>
+                            <i>Treatment: Apply fungicide and remove infected leaves.</i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="container">
+            <h2 class="section-title">Key Capabilities</h2>
+            <div class="grid features-grid">
+
+                <div class="feature-card">
+                    <div class="feature-icon">📵</div>
+                    <h3>100% Offline Inference</h3>
+                    <p>Designed for rural environments. TensorFlow Lite runs natively on your smartphone, detecting
+                        diseases instantly without needing internet access.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Authenticity Verification</h3>
+                    <p>Advanced dual-model checking ensures the image uploaded is a real crop leaf, preventing
+                        artificial or generic damage from fooling the AI.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Bilingual Localization</h3>
+                    <p>Built-in English and Tamil support to ensure the technology is accessible to local farmers
+                        directly in their native language.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Market Insights</h3>
+                    <p>Integrated data feeds to provide farmers with crop-specific soil recommendations and current
+                        local market selling suggestions.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">The AI Pipeline</h2>
+            <p class="section-subtitle">A seamless system architecture optimized for Android.</p>
+
+            <div class="pipeline-flow">
+                <div class="step">
+                    <div class="circle">1</div>
+                    <p><strong>CameraX Capture</strong><br>Farmer takes a photo</p>
+                </div>
+                <div class="arrow">↓</div>
+                <div class="step">
+                    <div class="circle">2</div>
+                    <p><strong>Image Preprocessing</strong><br>Formatting on-device</p>
+                </div>
+                <div class="arrow">↓</div>
+                <div class="step">
+                    <div class="circle">3</div>
+                    <p><strong>Edge AI Model</strong><br>TensorFlow Lite inference</p>
+                </div>
+                <div class="arrow">↓</div>
+                <div class="step">
+                    <div class="circle">4</div>
+                    <p><strong>Detection</strong><br>Disease & Authenticity Check</p>
+                </div>
+                <div class="arrow">↓</div>
+                <div class="step result-step">
+                    <div class="circle">5</div>
+                    <p><strong>Dashboard Results</strong><br>Treatment & Market Insights</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Download -->
+    <section id="download" class="section">
+        <div class="container cta-container">
+            <h2>Ready to Digitize Farming?</h2>
+            <p>AgroGuard AI provides farmers with an intelligent crop health assistant by combining mobile technology
+                and offline artificial intelligence.</p>
+
+            <!-- Actual Download Button linking to the APK in the same folder -->
+            <a href="app-release.apk" download class="btn btn-primary btn-large">
+                ↓ Download Android APK
+            </a>
+            <p class="requirements">Requires Android 8.0 (API 24) or higher.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AgroGuard AI | Hackathon Demo Project.</p>
+            <p class="footer-note">Built with Kotlin, TensorFlow Lite, and CameraX.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
